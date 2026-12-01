@@ -1,4 +1,4 @@
-/* Greeley area map (CO197 Northern Weld County: ZIPs 80534, 80543, 80546, 80550,
+/* Northern Weld County area map (CO197, page at /greeley: ZIPs 80534, 80543, 80546, 80550,
  * 80615, 80620, 80622, 80623, 80631, 80634, 80644, 80645, 80651).
  *
  * Pins:  red = high school, blue = middle school. Hover a pin to see the school

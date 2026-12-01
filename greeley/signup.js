@@ -1,10 +1,10 @@
-/* Shared "Get Involved" form for the Greeley area page.
+/* Shared "Get Involved" form for the Northern Weld County area page.
  * Any element with data-get-involved="<Role name>" opens the form with that
  * role pre-checked (empty value = nothing pre-checked).
  */
 (function () {
   var AREA = "greeley";
-  var AREA_NAME = "Greeley";
+  var AREA_NAME = "Northern Weld County";
   var ROLES = ["Leader Care & Hospitality", "Prayer Team", "Events", "Resource Development", "Ministry Admin Support"];
   // Shared sign-up Worker for all area pages.
   var ENDPOINT = "https://yl-area-signup.gill-ec1.workers.dev/";
