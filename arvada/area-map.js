@@ -1,7 +1,7 @@
 /* Arvada area map (CO185: ZIPs 80001-80007, 80030).
  *
- * Pins:  red = high school, blue = middle school. Click a pin for the address
- *        and directions; nothing happens on hover.
+ * Pins:  red = high school, blue = middle school. Hover a pin to see the school
+ *        name; click it for the address and directions.
  *
  * To add a school, add it to SCHOOLS below (type "hs" or "ms").
  */
@@ -42,10 +42,13 @@
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
 
+  var canHover = window.matchMedia && window.matchMedia("(hover: hover)").matches;
+
   SCHOOLS.forEach(function (s) {
     var t = TYPES[s.type];
     var dir = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(s.name + ", " + s.address);
     s.marker = L.marker([s.lat, s.lng], { icon: pin(t.color), alt: s.name }).addTo(map);
+    if (canHover) s.marker.bindTooltip(esc(s.name), { direction: "top", offset: [0, -34], className: "sj-name-tip", opacity: 1 });
     s.marker.bindPopup('<div class="vol-pop"><strong>' + esc(s.name) + '</strong>' +
       '<span class="sj-pop-type" style="color:' + t.color + '">' + t.short + '</span>' +
       '<br>' + esc(s.address) + '<br><a href="' + dir + '" target="_blank" rel="noopener">Directions &rarr;</a></div>');
