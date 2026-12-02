@@ -147,4 +147,4 @@
   @media(max-width:720px){.sj-key{grid-column:1/-1;}.sj-note{grid-column:1/-1;}}
   .leaflet-tooltip.sj-name-tip{font-family:"Source Sans 3",sans-serif;font-size:.85rem;font-weight:600;color:var(--yl-navy);padding:5px 10px;border-radius:8px;border:1px solid var(--yl-border);box-shadow:0 3px 10px rgba(26,47,78,.16);}
   /* Greeley: larger area, longer school list */
-  @media(min-width:721px){#area-map{height:540px;}.map-list{max-height:540px;overflow-y:auto;}}
+  @media(min-width:721px){#area-map{height:500px;}.map-list{max-height:500px;overflow-y:auto;}}
