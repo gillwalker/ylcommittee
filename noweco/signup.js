@@ -3,7 +3,7 @@
  * role pre-checked (empty value = nothing pre-checked).
  */
 (function () {
-  var AREA = "northweldcty";
+  var AREA = "noweco";
   var AREA_NAME = "Northern Weld County";
   var ROLES = ["Leader Care & Hospitality", "Prayer Team", "Events", "Resource Development", "Ministry Admin Support"];
   // Shared sign-up Worker for all area pages.

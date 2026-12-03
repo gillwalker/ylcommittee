@@ -1,4 +1,4 @@
-/* Northern Weld County area map (CO197, page at /northweldcty).
+/* Northern Weld County area map (CO197, page at /noweco).
  *
  * Pins:  red = high school with Young Life, blue = middle school with Young Life,
  *        gray = no Young Life ministry yet. Hover a pin for the school name and
